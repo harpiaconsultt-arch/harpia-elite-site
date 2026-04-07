@@ -74,6 +74,8 @@ const Header = () => {
             className="lg:hidden text-foreground p-2"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle menu"
+            aria-expanded={isMobileMenuOpen}
+            aria-controls="mobile-nav"
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -81,7 +83,7 @@ const Header = () => {
 
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
-          <nav className="lg:hidden mt-6 pb-4 border-t border-silver/20 pt-6">
+          <nav id="mobile-nav" className="lg:hidden mt-6 pb-4 border-t border-silver/20 pt-6">
             <div className="flex flex-col gap-4">
               {navLinks.map((link) => (
                 <button
