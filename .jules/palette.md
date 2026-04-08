@@ -1,0 +1,3 @@
+## 2025-04-08 - Accessibility Skip Link with Fixed Header
+**Learning:** In applications with a fixed header, implementing a "Skip to Content" link requires targeting a main element with `tabIndex={-1}` for programmatic focus and `scroll-mt-24` (or similar) to prevent the header from obscuring the top of the content area. Additionally, using visual verification (screenshots) for focus states is more reliable than `activeElement` assertions in headless environments for elements with negative tabIndex.
+**Action:** Use the pattern of `sr-only focus:not-sr-only` for the link and ensure the target has `tabIndex={-1}`, `outline-none`, and an appropriate `scroll-mt` utility.
