@@ -1,0 +1,3 @@
+## 2025-03-24 - Accessible Navigation with Fixed Headers
+**Learning:** In applications with fixed headers, simply adding a "Skip to Content" link is insufficient as the browser's default scroll behavior may place the target content underneath the header. Using Tailwind's `scroll-mt-{size}` utility on the target element allows for an offset that ensures the content is visible upon focus. Additionally, `tabIndex={-1}` on the target is necessary for reliable programmatic focus across all browsers without making the element part of the natural tab order.
+**Action:** Always pair "Skip to Content" links with `scroll-mt` and `tabIndex={-1}` on the target element in projects with sticky or fixed navigation.
