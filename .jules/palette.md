@@ -1,0 +1,3 @@
+## 2026-04-18 - [Accessibility and Fixed Header Scroll Management]
+**Learning:** In landing pages with fixed/sticky headers (approx. 80px), anchor navigation links often obscure the target section's title. Using Tailwind's `scroll-mt-24` on the target element or its container ensures the content aligns perfectly below the header. Additionally, a "Skip to Content" link is essential for keyboard accessibility, especially with heavy navigation headers.
+**Action:** Always check anchor navigation for header overlap and add `scroll-mt-*` to section containers. Implement skip links as the first focusable element targeting a `#main-content` area with `tabIndex={-1}` and `outline-none`.
