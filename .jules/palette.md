@@ -1,0 +1,3 @@
+## 2025-03-24 - Accessible Navigation with Skip Links
+**Learning:** A "Skip to main content" link is essential for keyboard and screen reader accessibility on landing pages. For reliable programmatic focus in React/Vite environments, the target `<main>` element must have `tabIndex={-1}` and `outline-none`. To prevent fixed headers from obscuring the content after the jump, Tailwind's `scroll-mt-*` utility (e.g., `scroll-mt-24`) is crucial.
+**Action:** Always include a skip-link as the first focusable element in the DOM. Pair it with a target that is specifically configured for focus reception and scroll positioning to ensure a smooth, accessible transition.
