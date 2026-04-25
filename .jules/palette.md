@@ -1,0 +1,3 @@
+## 2026-04-25 - Implement Skip to Content Pattern
+**Learning:** The application uses a fixed header (approx. 80px tall) and many sections with entrance animations. A 'Skip to main content' link is essential for keyboard accessibility, but its target must use `scroll-mt-24` and `outline-none` to avoid being obscured by the header or showing an ugly focus ring on the entire container while still receiving programmatic focus.
+**Action:** Always include a skip-link as the first focusable element, targeting a `<main>` element with `id="main-content"`, `tabIndex={-1}`, and `scroll-mt-24` for reliable navigation and visibility.
