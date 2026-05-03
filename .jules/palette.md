@@ -1,0 +1,3 @@
+## 2025-05-15 - Accessible Navigation with Fixed Headers
+**Learning:** In applications with a fixed header, implementing a "Skip to Content" link requires more than just an anchor. The target element needs `scroll-mt-[header-height]` (e.g., `scroll-mt-24`) to prevent the header from obscuring the top of the content area after navigation. Additionally, adding `tabIndex={-1}` to the `<main>` target ensures it can receive programmatic focus even if it's not a naturally focusable element, which helps screen readers move their virtual cursor to the right place.
+**Action:** Always pair "Skip to Content" links with `scroll-mt` and `tabIndex={-1}` on the target container to ensure a smooth transition for keyboard and screen reader users.

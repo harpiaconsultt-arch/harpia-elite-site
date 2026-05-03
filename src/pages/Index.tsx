@@ -16,10 +16,16 @@ import AnimatedSection from "@/components/AnimatedSection";
 const Index = () => {
   return (
     <div className="min-h-screen">
+      <a
+        href="#main-content"
+        className="fixed left-4 -top-20 focus:top-4 z-[70] bg-navy text-white px-4 py-2 rounded-md border border-silver/20 transition-all duration-300 shadow-xl focus:ring-2 focus:ring-silver/40 outline-none"
+      >
+        Pular para o conteúdo principal
+      </a>
       <Header />
       <WhatsAppButton />
       
-      <main>
+      <main id="main-content" tabIndex={-1} className="outline-none scroll-mt-24">
         <HeroSection />
         
         <AnimatedSection>
