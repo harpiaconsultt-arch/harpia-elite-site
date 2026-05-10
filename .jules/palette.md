@@ -1,0 +1,3 @@
+## 2024-05-15 - Accessible Anchor Navigation with Fixed Headers
+**Learning:** In applications with a fixed/sticky header, standard anchor link navigation (`#section-id`) causes the target content to be obscured by the header as the browser scrolls the element to the very top of the viewport. This breaks the visual context and accessibility.
+**Action:** Always apply Tailwind's `scroll-mt-{size}` (e.g., `scroll-mt-24` for a 6rem header) to any element that serves as a navigation target. Additionally, ensure the "Skip to Content" target (`main` element) has `tabIndex={-1}` and `outline-none` to receive programmatic focus reliably without a visual ring unless it's being interacted with.
