@@ -1,0 +1,3 @@
+## 2024-05-24 - Accessibility: Skip to Content with Fixed Headers
+**Learning:** When implementing a 'Skip to Content' link in an application with a fixed header (e.g., `h-24`), the target element (usually `<main>`) needs `scroll-mt-24` (or equivalent offset) to prevent the fixed header from obscuring the start of the content. Additionally, the target must have `tabIndex={-1}` and `outline-none` for reliable programmatic focus across all browsers without adding unwanted visual outlines for mouse users.
+**Action:** Always pair 'Skip to Content' links with `scroll-mt-{header_height}`, `tabIndex={-1}`, and `outline-none` on the target main content container.
