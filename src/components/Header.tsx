@@ -34,14 +34,21 @@ const Header = () => {
   };
 
   return (
-    <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? "bg-navy/95 backdrop-blur-md shadow-lg py-4"
-          : "bg-transparent py-6"
-      }`}
-    >
-      <div className="container mx-auto px-6 lg:px-12">
+    <>
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only fixed top-4 left-4 z-[100] bg-primary text-primary-foreground px-4 py-2 rounded-md transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2"
+      >
+        Pular para o conteúdo principal
+      </a>
+      <header
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+          isScrolled
+            ? "bg-navy/95 backdrop-blur-md shadow-lg py-4"
+            : "bg-transparent py-6"
+        }`}
+      >
+        <div className="container mx-auto px-6 lg:px-12">
         <div className="flex items-center justify-between">
           {/* Logo */}
           <a href="#" className="flex flex-col">
@@ -98,8 +105,9 @@ const Header = () => {
             </div>
           </nav>
         )}
-      </div>
-    </header>
+        </div>
+      </header>
+    </>
   );
 };
 
