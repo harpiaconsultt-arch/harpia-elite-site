@@ -1,0 +1,3 @@
+## 2025-05-15 - Fixed Header Navigation and Content Offset
+**Learning:** In applications with a fixed header (e.g., 6rem/96px), standard anchor navigation and "Skip to Content" links will cause the header to obscure the top of the target content. Additionally, screen readers and keyboard users require explicit focus management when jumping to main content.
+**Action:** Always apply `scroll-mt-24` (or equivalent header height) to the `<main>` element and section targets to ensure visibility upon navigation. Ensure the `<main>` element has `id="main-content"`, `tabIndex={-1}`, and `outline-none` to receive focus reliably without a visual ring.
