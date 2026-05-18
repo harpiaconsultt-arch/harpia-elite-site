@@ -1,0 +1,3 @@
+## 2025-05-15 - [Accessibility: Skip to Content Link]
+**Learning:** For a "Skip to Content" link to work reliably across all browsers and screen readers, the target element (usually `<main>`) must have `tabIndex={-1}`. This allows it to receive programmatic focus even if it's not a naturally interactive element. Additionally, using Tailwind's `scroll-mt` (scroll margin top) is crucial when the site has a fixed header to ensure the content isn't obscured after the jump.
+**Action:** Always include `tabIndex={-1}` and appropriate `scroll-mt-*` on the main content container when implementing skip links in projects with fixed headers.
