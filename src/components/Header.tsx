@@ -41,6 +41,12 @@ const Header = () => {
           : "bg-transparent py-6"
       }`}
     >
+      <a
+        href="#main-content"
+        className="absolute left-4 top-4 -translate-y-[200%] bg-silver text-navy px-4 py-2 rounded-md font-semibold transition-transform focus:translate-y-0 z-[60]"
+      >
+        Pular para o conteúdo principal
+      </a>
       <div className="container mx-auto px-6 lg:px-12">
         <div className="flex items-center justify-between">
           {/* Logo */}
@@ -74,6 +80,7 @@ const Header = () => {
             className="lg:hidden text-foreground p-2"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle menu"
+            aria-expanded={isMobileMenuOpen}
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
