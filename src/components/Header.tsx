@@ -34,14 +34,21 @@ const Header = () => {
   };
 
   return (
-    <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? "bg-navy/95 backdrop-blur-md shadow-lg py-4"
-          : "bg-transparent py-6"
-      }`}
-    >
-      <div className="container mx-auto px-6 lg:px-12">
+    <>
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-silver focus:text-navy focus:rounded-md focus:font-semibold focus:outline-none focus:ring-2 focus:ring-navy focus:ring-offset-2 transition-all"
+      >
+        Skip to content
+      </a>
+      <header
+        className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
+          isScrolled
+            ? "bg-navy/95 backdrop-blur-md shadow-lg py-4"
+            : "bg-transparent py-6"
+        }`}
+      >
+        <div className="container mx-auto px-6 lg:px-12">
         <div className="flex items-center justify-between">
           {/* Logo */}
           <a href="#" className="flex flex-col">
@@ -74,6 +81,7 @@ const Header = () => {
             className="lg:hidden text-foreground p-2"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
             aria-label="Toggle menu"
+            aria-expanded={isMobileMenuOpen}
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -98,8 +106,9 @@ const Header = () => {
             </div>
           </nav>
         )}
-      </div>
-    </header>
+        </div>
+      </header>
+    </>
   );
 };
 
