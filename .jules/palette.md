@@ -1,0 +1,3 @@
+## 2025-05-22 - Skip to Content Accessibility Pattern
+**Learning:** A "Skip to Content" link is a critical accessibility feature that allows keyboard and screen reader users to bypass repetitive navigation links. For it to work effectively, the target (usually a `<main>` element) must have a unique ID, be programmatically focusable (via `tabIndex={-1}`), and have `scroll-mt` applied to account for fixed headers.
+**Action:** Always include a "Skip to Content" link in the `Header` component and ensure every page-level component defines a corresponding `<main id="main-content" tabIndex={-1} ...>` element.
