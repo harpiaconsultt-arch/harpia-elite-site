@@ -1,5 +1,7 @@
-import { useLocation } from "react-router-dom";
+import { useLocation, Link } from "react-router-dom";
 import { useEffect } from "react";
+import Header from "../components/Header";
+import Footer from "../components/sections/Footer";
 
 const NotFound = () => {
   const location = useLocation();
@@ -9,14 +11,18 @@ const NotFound = () => {
   }, [location.pathname]);
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-muted">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">404</h1>
-        <p className="mb-4 text-xl text-muted-foreground">Oops! Page not found</p>
-        <a href="/" className="text-primary underline hover:text-primary/90">
-          Return to Home
-        </a>
-      </div>
+    <div className="min-h-screen">
+      <Header />
+      <main id="main-content" tabIndex={-1} className="flex min-h-[calc(100vh-200px)] items-center justify-center bg-off-white scroll-mt-24 outline-none pt-24">
+        <div className="text-center">
+          <h1 className="mb-4 text-6xl font-bold text-navy font-display">404</h1>
+          <p className="mb-8 text-xl text-silver-dark font-medium">Ops! Página não encontrada</p>
+          <Link to="/" className="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-md text-white bg-navy hover:bg-navy-light transition-colors duration-300">
+            Voltar para o Início
+          </Link>
+        </div>
+      </main>
+      <Footer />
     </div>
   );
 };
