@@ -1,0 +1,3 @@
+## 2025-05-15 - Global Accessibility & Page Consistency
+**Learning:** All functional pages, including error pages like NotFound.tsx, must include the global Header and Footer components. This ensures that global accessibility features, such as the "Skip to content" link, are consistently available to users regardless of their entry point or status on the site. Additionally, using Tailwind's `scroll-mt-24` on the main content target prevents the fixed header from obscuring the top of the content area during anchor navigation.
+**Action:** Always wrap page-level components in the application's shell and ensure a consistent `main-content` target exists with appropriate scroll offsets and focus management.
