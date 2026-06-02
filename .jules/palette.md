@@ -1,0 +1,3 @@
+## 2025-03-24 - Accessibility: Skip Link & Fixed Header Synergy
+**Learning:** When using a fixed header, a "Skip to content" link requires specific styles to remain accessible and functional. The link itself needs `focus:fixed` to ensure it doesn't push the header down when it appears, and the target container needs `scroll-mt` (matching the header height) to prevent the header from obscuring the content once the link is activated. Additionally, all functional pages (like 404) must include global layout components to maintain these accessibility features site-wide.
+**Action:** Always pair fixed headers with `scroll-mt` on main content targets and ensure error pages are not excluded from the global layout and accessibility strategy.
