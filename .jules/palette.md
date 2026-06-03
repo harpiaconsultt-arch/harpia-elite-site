@@ -1,0 +1,4 @@
+## 2025-05-15 - [Accessibility & 404 UX]
+**Learning:** Single-page landing sites with fixed headers (like this one at 96px) often trap keyboard users in the navigation. A "Skip to content" link is critical, but it must target an element with `tabIndex={-1}` and `scroll-mt-24` (or similar) to prevent the header from obscuring the target content. Additionally, conditional rendering of mobile menus in React requires `aria-expanded` and `aria-controls` on the trigger to programmatically signal state to assistive technologies, as the menu element may be absent from the DOM when closed.
+
+**Action:** Always pair a hidden-until-focused skip link in the `Header` with a corresponding `main#main-content` in page components. Ensure all mobile menu toggles use ARIA attributes to describe the state of dynamic navigation elements.
