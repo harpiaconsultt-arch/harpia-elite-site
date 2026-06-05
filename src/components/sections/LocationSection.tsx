@@ -148,6 +148,7 @@ Gostaria de solicitar um orçamento para laudo técnico de engenharia.`;
                         id="nome"
                         type="text"
                         name="nome"
+                        autoComplete="name"
                         placeholder="Digite seu nome"
                         value={formData.nome}
                         onChange={handleInputChange}
@@ -166,6 +167,7 @@ Gostaria de solicitar um orçamento para laudo técnico de engenharia.`;
                         id="telefone"
                         type="tel"
                         name="telefone"
+                        autoComplete="tel"
                         placeholder="(00) 00000-0000"
                         value={formData.telefone}
                         onChange={handleInputChange}
@@ -197,6 +199,7 @@ Gostaria de solicitar um orçamento para laudo técnico de engenharia.`;
                   <Button 
                     type="submit" 
                     className="w-full bg-[#25D366] hover:bg-[#20BD5A] text-white font-semibold h-12 text-base shadow-md hover:shadow-lg transition-all duration-300"
+                    aria-label="Enviar solicitação de orçamento via WhatsApp (abre em nova aba)"
                   >
                     <Send className="w-5 h-5 mr-2" aria-hidden="true" />
                     Enviar via WhatsApp
