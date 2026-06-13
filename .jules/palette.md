@@ -1,0 +1,3 @@
+## 2026-06-13 - [Accessibility] Implementing "Skip to Content" with Fixed Headers
+**Learning:** In applications with a fixed header (e.g., `h-24`), a "Skip to Content" link requires specific Tailwind utilities like `focus:fixed`, `focus:top-4`, and a high `z-index` to be visible over the navigation when focused. Furthermore, the target `<main>` element must use `scroll-mt-[height]` to prevent the header from obscuring the top of the content after navigation.
+**Action:** Always pair skip links with `scroll-mt` on the target and ensure the link's focus state has a higher stacking context than the sticky/fixed header.
