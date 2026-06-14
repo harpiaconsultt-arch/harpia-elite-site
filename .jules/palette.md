@@ -1,0 +1,3 @@
+## 2026-06-14 - [Mobile Menu Accessibility ARIA Attributes]
+**Learning:** For components that conditionally mount/unmount their target elements (like mobile menus), the `aria-controls` attribute on the trigger should be set to `undefined` when the target is not present in the DOM to maintain valid ARIA state. Using localized dynamic `aria-label` and `aria-expanded` significantly improves the experience for assistive technology users.
+**Action:** When implementing toggles, always ensure `aria-controls` is dynamic and only points to existing elements, and provide state-specific `aria-label` values.
