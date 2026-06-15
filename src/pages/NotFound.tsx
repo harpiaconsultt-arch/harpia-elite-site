@@ -1,22 +1,21 @@
-import { useLocation } from "react-router-dom";
-import { useEffect } from "react";
+import { Link } from "react-router-dom";
+import Header from "@/components/Header";
+import Footer from "@/components/sections/Footer";
 
 const NotFound = () => {
-  const location = useLocation();
-
-  useEffect(() => {
-    console.error("404 Error: User attempted to access non-existent route:", location.pathname);
-  }, [location.pathname]);
-
   return (
-    <div className="flex min-h-screen items-center justify-center bg-muted">
-      <div className="text-center">
-        <h1 className="mb-4 text-4xl font-bold">404</h1>
-        <p className="mb-4 text-xl text-muted-foreground">Oops! Page not found</p>
-        <a href="/" className="text-primary underline hover:text-primary/90">
-          Return to Home
-        </a>
-      </div>
+    <div className="min-h-screen flex flex-col">
+      <Header />
+      <main id="main-content" tabIndex={-1} className="flex-1 flex items-center justify-center bg-off-white pt-32 pb-12 outline-none scroll-mt-24">
+        <div className="text-center px-6">
+          <h1 className="mb-4 text-6xl font-bold text-navy">404</h1>
+          <p className="mb-8 text-xl text-silver-dark">Ops! Página não encontrada.</p>
+          <Link to="/" className="inline-flex items-center justify-center h-12 px-8 rounded-md bg-navy text-foreground font-medium hover:bg-navy/90 transition-all">
+            Voltar para o Início
+          </Link>
+        </div>
+      </main>
+      <Footer />
     </div>
   );
 };

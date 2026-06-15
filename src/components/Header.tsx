@@ -41,6 +41,12 @@ const Header = () => {
           : "bg-transparent py-6"
       }`}
     >
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[60] bg-silver text-navy px-4 py-2 rounded-md font-medium shadow-lg"
+      >
+        Ir para o conteúdo
+      </a>
       <div className="container mx-auto px-6 lg:px-12">
         <div className="flex items-center justify-between">
           {/* Logo */}
@@ -73,7 +79,9 @@ const Header = () => {
           <button
             className="lg:hidden text-foreground p-2"
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            aria-label="Toggle menu"
+            aria-expanded={isMobileMenuOpen}
+            aria-controls={isMobileMenuOpen ? "mobile-nav" : undefined}
+            aria-label={isMobileMenuOpen ? "Fechar menu" : "Abrir menu"}
           >
             {isMobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
           </button>
@@ -81,7 +89,10 @@ const Header = () => {
 
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
-          <nav className="lg:hidden mt-6 pb-4 border-t border-silver/20 pt-6">
+          <nav
+            id="mobile-nav"
+            className="lg:hidden mt-6 pb-4 border-t border-silver/20 pt-6"
+          >
             <div className="flex flex-col gap-4">
               {navLinks.map((link) => (
                 <button
