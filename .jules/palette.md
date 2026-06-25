@@ -1,0 +1,3 @@
+## 2025-03-24 - [Mobile Menu Accessibility & Localization]
+**Learning:** For a Portuguese-language site like Harpia Consultoria, accessibility attributes (like `aria-label`) must be localized to PT-BR to maintain consistency with the page content, even if the underlying codebase initially used some English placeholders. Using dynamic `aria-expanded` and `aria-controls` provides essential state information for screen reader users.
+**Action:** Always use localized strings for ARIA attributes that match the site's primary language. Ensure interactive toggles implement `aria-expanded` and `aria-controls` to programmatically communicate visibility states.
