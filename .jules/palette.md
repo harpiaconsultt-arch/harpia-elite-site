@@ -1,0 +1,3 @@
+## 2025-05-22 - [Mobile Menu Accessibility & Conditional ARIA Attributes]
+**Learning:** When implementing accessibility for disclosure widgets (like mobile menus) that unmount their content when closed, the `aria-controls` attribute should be dynamically set to `undefined` (or omitted) when the target element is not in the DOM. Additionally, ARIA labels must be localized to the application's primary language (PT-BR in this case) to ensure a consistent experience for screen reader users.
+**Action:** Always link toggle buttons to their targets using `aria-controls` and `id`, while ensuring `aria-expanded` and `aria-label` reflect the current state.
