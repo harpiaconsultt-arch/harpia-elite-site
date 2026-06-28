@@ -19,7 +19,7 @@ const Index = () => {
       <Header />
       <WhatsAppButton />
       
-      <main>
+      <main id="main-content" tabIndex={-1} className="outline-none">
         <HeroSection />
         
         <AnimatedSection>
